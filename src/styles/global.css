@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon: #CFFF04;
+  --color-neon-hover: #b2db00;
+  --color-dark: #0A0A0A;
+  --color-surface: #141414;
+  --color-surface-light: #1F1F1F;
+
+  --font-heading: 'Oswald', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}

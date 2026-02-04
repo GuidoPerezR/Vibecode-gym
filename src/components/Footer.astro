@@ -1,0 +1,38 @@
+<footer id="contact" class="bg-surface-light pt-24 border-t border-white/5">
+    <div class="container mx-auto px-8 max-w-[1200px]">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+            <div>
+                <a href="#" class="inline-block font-heading text-3xl font-bold text-white mb-4 tracking-wider">
+                    IRON<span class="text-neon">CORE</span>
+                </a>
+                <p class="text-gray-400 leading-relaxed max-w-sm">
+                    Donde la disciplina se encuentra con los resultados. Únete a la revolución fitness hoy mismo.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-xl font-heading font-bold text-white mb-6 uppercase">Contacto</h4>
+                <div class="space-y-4 text-gray-400">
+                    <p class="flex items-center gap-3"><span class="text-xl">📍</span> Av. Principal 123, Ciudad Deportiva</p>
+                    <p class="flex items-center gap-3"><span class="text-xl">📞</span> +52 (55) 1234-5678</p>
+                    <p class="flex items-center gap-3"><span class="text-xl">📧</span> info@ironcoregym.com</p>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-xl font-heading font-bold text-white mb-6 uppercase">Síguenos</h4>
+                <div class="flex flex-col gap-3">
+                    {['Instagram', 'Facebook', 'Twitter'].map(social => (
+                        <a href="#" class="text-gray-400 hover:text-neon transition-colors flex items-center gap-2 group">
+                            <span class="w-1.5 h-1.5 bg-neon rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                            {social}
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-dark py-6 text-center text-sm text-gray-500 border-t border-white/5">
+        <p>&copy; 2024 Iron Core Gym. Todos los derechos reservados.</p>
+    </div>
+</footer>

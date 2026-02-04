@@ -1,0 +1,51 @@
+<section id="services" class="py-24 bg-surface">
+  <div class="container mx-auto px-8 max-w-[1200px]">
+    <div class="text-center mb-16">
+      <h2
+        class="font-heading text-4xl md:text-5xl lg:text-6xl text-white mb-4 uppercase"
+      >
+        NUESTROS <span class="text-neon">SERVICIOS</span>
+      </h2>
+      <p class="text-gray-400">
+        Todo lo que necesitas para construir tu mejor versión.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      {
+        [
+          {
+            icon: "💪",
+            title: "Área de Pesas",
+            desc: "Zona libre y máquinas de última generación para hipertrofia y fuerza.",
+          },
+          {
+            icon: "🏃",
+            title: "Zona Cardio",
+            desc: "Cintas, elípticas y escaladoras para llevar tu resistencia al máximo.",
+          },
+          {
+            icon: "🥊",
+            title: "Clases Grupales",
+            desc: "CrossFit, Boxeo, Yoga y Spinning dirigidos por expertos.",
+          },
+          {
+            icon: "🏋️‍♂️",
+            title: "Personal Trainer",
+            desc: "Planes personalizados y seguimiento 1 a 1 para resultados rápidos.",
+          },
+        ].map((service) => (
+          <div class="bg-surface-light p-10 border border-white/5 transition-all duration-300 hover:-translate-y-2 hover:border-neon group">
+            <div class="text-5xl mb-6 text-neon">{service.icon}</div>
+            <h3 class="text-2xl mb-4 text-white font-heading uppercase">
+              {service.title}
+            </h3>
+            <p class="text-gray-400 leading-relaxed group-hover:text-gray-300 transition-colors">
+              {service.desc}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
